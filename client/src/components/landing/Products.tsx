@@ -83,7 +83,7 @@ export default function Products() {
               <div className="relative">
                 <div className="inline-flex items-center space-x-2 mb-6">
                   <div className="w-2 h-2 bg-purple-500 rounded-full animate-pulse"></div>
-                  <span className="text-purple-400 font-mono text-xs uppercase">Coming Q2 2026</span>
+                  <span className="text-purple-400 font-mono text-xs uppercase">Coming soon</span>
                 </div>
                 <h3 className="text-3xl font-display font-medium text-white mb-4">Managed Enclava Cloud</h3>
                 <p className="text-muted-foreground mb-8 leading-relaxed">

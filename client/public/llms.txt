@@ -17,7 +17,7 @@ Enclava provides a confidential inference API that works with any model, plus re
 - [Autonomous AI Agents](/products/agents.md): Agentic runtime with tool use, multi-knowledge base access, and MCP integration
 - [Document Extraction](/products/extract.md): Structured data extraction from sensitive documents with predefined and custom templates
 - [Self-Hosted Platform](/products/self-hosted.md): Deploy on your infrastructure with full control, open source
-- [Managed Cloud](/products/managed-cloud.md): Confidential AI as a service, coming Q2 2026
+- [Managed Cloud](/products/managed-cloud.md): Confidential AI as a service, coming soon
 
 ## Services
 

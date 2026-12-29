@@ -57,7 +57,7 @@ Deploy private AI in your environment with full control. Open-source, secure by 
 - **Complete Control**: Deploy on your infrastructure with full administrative access.
 - **Cost Optimized**: Deploy once, use forever. Pay for the tokens you use.
 
-### Managed Enclava Cloud (Coming Q2 2026)
+### Managed Enclava Cloud (Coming soon)
 
 Confidential AI as a service. All the power of Enclava without the operational overhead. We manage the TEE infrastructure, scaling, and updates.
 
