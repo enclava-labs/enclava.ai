@@ -14,7 +14,7 @@ Deploy on your own infrastructure with full control. Open source, community supp
 
 [View Documentation](https://docs.enclava.ai)
 
-## Hosted (Coming Q2 2026)
+## Hosted (Coming soon)
 
 **"Host it for me"**
 

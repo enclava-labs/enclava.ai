@@ -17,7 +17,7 @@ export default function ManagedCloud() {
           <div className="container mx-auto px-6 relative z-10">
             <div className="max-w-4xl mx-auto text-center">
               <div className="inline-flex items-center space-x-2 px-3 py-1 rounded-full border border-purple-500/30 bg-purple-500/10 text-purple-300 text-xs font-mono mb-6">
-                <span className="animate-pulse">COMING Q2 2026</span>
+                <span className="animate-pulse">COMING SOON</span>
               </div>
               <h1 className="text-5xl md:text-7xl font-display font-bold text-white mb-6 leading-tight">
                 Managed <br />

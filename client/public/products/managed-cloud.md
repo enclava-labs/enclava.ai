@@ -1,6 +1,6 @@
 # Managed Enclava Cloud
 
-> Coming Q2 2026. Confidential AI as a service. All the power of Enclava without the operational overhead. We manage the confidential infrastructure, you focus on the AI.
+> Coming soon. Confidential AI as a service. All the power of Enclava without the operational overhead. We manage the confidential infrastructure, you focus on the AI.
 
 ## Benefits
 
